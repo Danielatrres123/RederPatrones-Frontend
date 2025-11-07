@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoMarket - Plataforma</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🌱 EcoMarket</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Productos</a></li>
+        <li><a href="#">Agregar Producto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="productos">
+      <h2>Lista de Productos</h2>
+      <div id="product-list" class="lista"></div>
+    </section>
+
+    <section class="agregar-producto">
+      <h2>Agregar Nuevo Producto</h2>
+      <form id="product-form">
+        <input type="text" id="name" placeholder="Nombre del producto" required />
+        <input type="number" id="price" placeholder="Precio" required />
+        <input type="text" id="category" placeholder="Categoría" required />
+        <button type="submit">Agregar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 EcoMarket. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
